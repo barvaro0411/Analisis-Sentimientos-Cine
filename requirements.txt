@@ -1,0 +1,9 @@
+streamlit
+pandas
+nltk
+scikit-learn
+deep-translator
+matplotlib
+wordcloud
+openpyxl
+lxml
