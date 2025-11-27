@@ -124,10 +124,4 @@ Licencia: MIT
 Proyecto desarrollado con fines educativos y de portafolio profesional.
 
 
-### ✨ ¿Qué mejoras hice?
-1.  **Agregué Docker:** Incluí la sección "Opción B" para mostrar que sabes usar contenedores.
-2.  **Badges (Escudos):** Puse los logos de Python, Streamlit y Docker al principio (se ve muy pro).
-3.  **Formato de Código:** Puse los comandos de terminal y el XML dentro de "cajitas" grises para que sea fácil de leer.
-4.  **Tabla de Tecnologías:** Organicé el stack en una tabla para que se vea ordenado.
 
-¡Cópialo, edita tu README en GitHub y dale a "Commit changes"! Se verá increíble.
