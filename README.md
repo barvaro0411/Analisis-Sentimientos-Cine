@@ -2,9 +2,9 @@
 
 ![Python](https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Sklearn-Machine%20Learning-orange?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Container-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-Este proyecto es una aplicación **Full-Stack de Data Science** diseñada para analizar opiniones de clientes (feedback), detectar emociones y generar reportes estratégicos automatizados. 
+Este proyecto es una aplicación **Full-Stack de Data Science** diseñada para analizar opiniones de clientes (feedback), detectar emociones y generar reportes estratégicos automatizados.
 
 Va más allá de un simple modelo predictivo: integra **Ingeniería de Datos (ETL)** para procesar múltiples formatos y **Lógica de Negocio** para la toma de decisiones.
 
@@ -35,52 +35,68 @@ Capacidad para ingerir datos crudos, procesarlos y exportar reportes limpios.
 
 ## 🛠️ Stack Tecnológico
 
-* **Lenguaje:** Python 3.13
-* **Interfaz Web:** Streamlit
-* **Machine Learning:** Scikit-Learn (LogisticRegression, TfidfVectorizer)
-* **Manipulación de Datos:** Pandas, Numpy
-* **Procesamiento de Texto (NLP):** NLTK, Deep-Translator
-* **Visualización:** Matplotlib, WordCloud
-* **Manejo de Archivos:** OpenPyXL, Lxml, IO
+| Área | Tecnologías |
+| :--- | :--- |
+| **Lenguaje** | Python 3.13 |
+| **Interfaz Web** | Streamlit |
+| **Machine Learning** | Scikit-Learn (LogisticRegression, TfidfVectorizer) |
+| **Manipulación de Datos** | Pandas, Numpy |
+| **NLP** | NLTK, Deep-Translator |
+| **Visualización** | Matplotlib, WordCloud |
+| **Manejo de Archivos** | OpenPyXL, Lxml, IO |
+| **Despliegue** | Docker |
 
 ---
 
-## 💻 Instalación y Uso Local
+## 💻 Instalación y Uso
 
-Sigue estos pasos para ejecutar el proyecto en tu computadora:
+Puedes ejecutar el proyecto de dos formas: **Localmente** con Python o usando **Docker**.
 
-1.  **Clonar el repositorio:**
-    ```bash
-    git clone [https://github.com/barvaro0411/Analisis-Sentimientos-Cine.git](https://github.com/barvaro0411/Analisis-Sentimientos-Cine.git)
-    cd Analisis-Sentimientos-Cine
-    ```
+### Opción A: Instalación Local
 
-2.  **Instalar dependencias:**
-    Asegúrate de tener Python instalado y ejecuta:
-    ```bash
-    pip install -r requirements.txt
-    ```
+1. **Clonar el repositorio:**
+   ```bash
+   git clone [https://github.com/barvaro0411/Analisis-Sentimientos-Cine.git](https://github.com/barvaro0411/Analisis-Sentimientos-Cine.git)
+   cd Analisis-Sentimientos-Cine
+Instalar dependencias:
 
-3.  **Ejecutar la aplicación:**
-    ```bash
-    streamlit run app.py
-    ```
+Bash
 
-4.  **Abrir en el navegador:**
-    La aplicación se abrirá automáticamente en `http://localhost:8501`.
+pip install -r requirements.txt
+Ejecutar la aplicación:
 
----
+Bash
 
-## 📂 Estructura del Proyecto
+streamlit run app.py
+La app abrirá en: http://localhost:8501
 
-```text
+Opción B: Ejecución con Docker 🐳 (Recomendado)
+Si no quieres instalar librerías de Python, usa Docker:
+
+Construir la imagen:
+
+Bash
+
+docker build -t analizador-cine .
+Correr el contenedor:
+
+Bash
+
+docker run -p 8501:8501 analizador-cine
+La app estará disponible en http://localhost:8501.
+
+📂 Estructura del Proyecto
+Plaintext
+
 Analisis-Sentimientos-Cine/
 │
-├── app.py                # Código principal de la aplicación (Frontend + Backend)
-├── IMDB Dataset.csv      # Dataset de entrenamiento (No incluido en repo por peso, ver Kaggle)
-├── requirements.txt      # Lista de librerías necesarias
-├── README.md             # Documentación del proyecto
-└── .gitignore            # Archivos ignorados por Git
+├── app.py                # Código principal (Frontend + Backend)
+├── Dockerfile            # Configuración para despliegue en Docker
+├── requirements.txt      # Dependencias del proyecto
+├── README.md             # Documentación
+└── .gitignore            # Archivos ignorados
+(Nota: El archivo IMDB Dataset.csv no se incluye en el repo por tamaño, debe descargarse de Kaggle o añadirse localmente).
+
 🧪 Pruebas de Ejemplo
 Prueba Individual
 Input: "La atención fue pésima y el producto llegó roto."
@@ -88,7 +104,7 @@ Input: "La atención fue pésima y el producto llegó roto."
 Output: 🔴 NEGATIVA (Confianza: 98%) -> Alerta: Riesgo de Churn.
 
 Prueba Masiva (XML)
-El sistema acepta estructuras XML como:
+El sistema acepta estructuras XML para carga masiva:
 
 XML
 
@@ -106,3 +122,12 @@ Desarrollador: Álvaro (@barvaro0411)
 Licencia: MIT
 
 Proyecto desarrollado con fines educativos y de portafolio profesional.
+
+
+### ✨ ¿Qué mejoras hice?
+1.  **Agregué Docker:** Incluí la sección "Opción B" para mostrar que sabes usar contenedores.
+2.  **Badges (Escudos):** Puse los logos de Python, Streamlit y Docker al principio (se ve muy pro).
+3.  **Formato de Código:** Puse los comandos de terminal y el XML dentro de "cajitas" grises para que sea fácil de leer.
+4.  **Tabla de Tecnologías:** Organicé el stack en una tabla para que se vea ordenado.
+
+¡Cópialo, edita tu README en GitHub y dale a "Commit changes"! Se verá increíble.
