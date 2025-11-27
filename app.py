@@ -29,7 +29,7 @@ st.sidebar.info("Modelo: Regresión Logística + TF-IDF (50k datos).")
 @st.cache_resource
 def entrenar_modelo():
     try:
-        ruta = "C:/Users/barva/proyectos/python/IMDB Dataset.csv"
+        ruta = "IMDB Dataset.csv"
         df = pd.read_csv(ruta)
     except FileNotFoundError:
         st.error(f"❌ ERROR CRÍTICO: No se encontró el archivo en: {ruta}")

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<licencias_medicas>
+  <licencia>
+    <folio>LM-2025-001</folio>
+    <paciente>Juan Pérez</paciente>
+    <dias_reposo>7</dias_reposo>
+    <diagnostico>Gripe Severa</diagnostico>
+    <relato_paciente>Me siento terrible, tengo mucha fiebre, dolor de cuerpo insoportable y no puedo levantarme de la cama. Es lo peor que he sentido.</relato_paciente>
+  </licencia>
+  
+  <licencia>
+    <folio>LM-2025-002</folio>
+    <paciente>Maria Gonzalez</paciente>
+    <dias_reposo>15</dias_reposo>
+    <diagnostico>Lumbago Mecánico</diagnostico>
+    <relato_paciente>Tengo un dolor agudo en la espalda baja que me impide caminar, es muy frustrante y doloroso, no puedo trabajar así.</relato_paciente>
+  </licencia>
+  
+  <licencia>
+    <folio>LM-2025-003</folio>
+    <paciente>Carlos Ruiz</paciente>
+    <dias_reposo>3</dias_reposo>
+    <diagnostico>Control Post-Operatorio</diagnostico>
+    <relato_paciente>La operación fue un éxito total, me siento genial y con mucha energía, la recuperación ha sido maravillosa y rápida.</relato_paciente>
+  </licencia>
+  
+  <licencia>
+    <folio>LM-2025-004</folio>
+    <paciente>Ana Torres</paciente>
+    <dias_reposo>30</dias_reposo>
+    <diagnostico>Trastorno de Ansiedad</diagnostico>
+    <relato_paciente>Siento una angustia constante, miedo y palpitaciones. No puedo concentrarme y me siento abrumada por todo, es una pesadilla.</relato_paciente>
+  </licencia>
+  
+  <licencia>
+    <folio>LM-2025-005</folio>
+    <paciente>Pedro Lagos</paciente>
+    <dias_reposo>2</dias_reposo>
+    <diagnostico>Chequeo General</diagnostico>
+    <relato_paciente>Todo bien, solo necesito un par de días para hacerme exámenes de rutina, me siento fuerte y saludable.</relato_paciente>
+  </licencia>
+</licencias_medicas>
